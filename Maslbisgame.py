@@ -1,0 +1,7 @@
+noun1 = input("enter the noun1")
+verb1 =input("enter the verb1")
+verb2 =input("enter the verb2")
+adjective1 = input ("enter the adjective1")
+print(f"today i saw a {noun1}")
+print(f"the {noun1} was {verb1} and {verb2}. ")
+print(f"it was very funny seeing the {noun1} {adjective1}")
